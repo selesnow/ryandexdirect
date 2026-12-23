@@ -37,7 +37,8 @@ Suggests: knitr,
           rmarkdown,
 		      kableExtra,
 		      googleAnalyticsR,
-		      rym
+		      rym,
+		      testthat (>= 3.2.0)
 Encoding: UTF-8
 Language: ru
 VignetteBuilder: knitr
