@@ -26,7 +26,7 @@ yadirAuth <- function(Login = getOption("ryandexdirect.user"), NewUser = FALSE, 
       token_raw <- httr::POST(
         "https://oauth.yandex.ru/token",
         body = list(
-          grant_type = gr_type,
+          grant_type = "refresh_token",
           refresh_token = token$refresh_token,
           client_id = id_cl,
           client_secret = secret_cl
