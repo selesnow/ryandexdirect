@@ -21,7 +21,7 @@ yadirGetReport <- function(ReportType        = "CUSTOM_REPORT",
   
   # FetchBy
   if (!is.null(FetchBy)) {
-    if ((DateRangeType != "CUSTOM_DATE") && (is.null(DateFrom)) && (is.null(DateTo)))
+    if (DateRangeType != "CUSTOM_DATE" || is.null(DateFrom) || is.null(DateTo))
         stop('You should use "FetchBy" parameter only with DateRangeType "CUSTOM_DATE" and existing DateFrom and DateTo.')
     #dates df
     dates <- date_ranges(DateFrom, DateTo, FetchBy)
