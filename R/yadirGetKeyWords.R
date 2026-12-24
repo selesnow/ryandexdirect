@@ -60,7 +60,7 @@ yadirGetKeyWords <- function(CampaignIds = NULL,
   while(camp_start <= camp_num){
     
     #composevector camps
-    camp_step   <-  if(camp_num - camp_start > 10) camp_step else camp_num - camp_start + 1
+    camp_step   <-  if(camp_num - camp_start >= 10) camp_step else camp_num - camp_start + 1
     
     #ids
     Ids             <- ifelse(is.na(Ids), NA,paste0(Ids, collapse = ","))
