@@ -139,7 +139,7 @@ yadirGetKeyWords <- function(CampaignIds = NULL,
       #
       packageStartupMessage(".", appendLF = F)
       #
-      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy + 1)
+      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy)
 	  units_spent <- units_spent + as.integer(strsplit(answer$headers$units, "/")[[1]][1])
     }
     

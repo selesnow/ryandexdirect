@@ -187,7 +187,7 @@ yadirGetAds <- function(CampaignIds   = NULL,
         packageStartupMessage(".", appendLF = F)
       }
       # if last iteration change lim
-      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy + 1)
+      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy)
     }
 
     # set offset to next iteration

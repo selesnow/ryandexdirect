@@ -166,7 +166,7 @@ yadirGetAdGroups <- function(CampaignIds   = NULL,
       # progressbar
       packageStartupMessage(".", appendLF = F)
       # check last iteration
-      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy + 1)
+      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy)
     }
     
     # next campaings
