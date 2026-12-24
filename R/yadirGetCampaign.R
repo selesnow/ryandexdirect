@@ -110,7 +110,7 @@ yadirGetCampaign <- function(
       }
       
       packageStartupMessage(".", appendLF = FALSE)
-      lim <- ifelse(is.null(data_raw$result$LimitedBy), "stoped", data_raw$result$LimitedBy + 1)
+      lim <- ifelse(is.null(data_raw$result$LimitedBy), "stoped", data_raw$result$LimitedBy)
     }
     
     result <- result %>%

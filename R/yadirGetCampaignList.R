@@ -131,7 +131,7 @@ yadirGetCampaignList <-
       # add progres
       packageStartupMessage(".", appendLF = F)
       # check for next iteraction
-      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy + 1)
+      lim <- ifelse(is.null(dataRaw$result$LimitedBy), "stoped",dataRaw$result$LimitedBy)
     }
     
     # convert to factor
