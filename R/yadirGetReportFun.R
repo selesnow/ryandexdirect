@@ -178,7 +178,8 @@ yadirGetReportFun <-
     pasr_start_time <- Sys.time()
     
     if(answer$status_code == 200){
-      df_new <- suppressMessages(content(answer,  "parsed", "text/tab-separated-values", encoding = "UTF-8"))
+      # Yandex Direct TSV reports emit raw quotes in Query/Criteria without CSV escaping
+      df_new <- suppressMessages(content(answer,  "parsed", "text/tab-separated-values", encoding = "UTF-8", quote = ""))
 
       # check data
       if(nrow(df_new) == 0){
